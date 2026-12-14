@@ -1,0 +1,33 @@
+#include<iostream>
+using namespace std;
+
+int main()
+{
+    int t;
+    cin>>t;
+    int ans=0;
+    while(t--)
+    {
+        int a,b,c;
+        cin>>a>>b>>c;
+        
+        int val=0;
+        if(a==1)
+        {
+            val++;
+        }
+        if(b==1)
+        {
+            val++;
+        }
+        if(c==1)
+        {
+            val++;
+        }
+        if(val>=2)
+        {
+            ans++;
+        }
+    }
+    cout<<ans<<endl;
+}
